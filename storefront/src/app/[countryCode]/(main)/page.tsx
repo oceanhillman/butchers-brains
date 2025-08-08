@@ -7,9 +7,9 @@ import { LocalizedLink } from "@/components/LocalizedLink"
 import { CollectionsSection } from "@/components/CollectionsSection"
 
 export const metadata: Metadata = {
-  title: "Medusa Next.js Starter Template",
+  title: "Butchers Brains",
   description:
-    "A performant frontend ecommerce starter template with Next.js 14 and Medusa.",
+    "Art by Butchers Brains",
 }
 
 const ProductTypesSection: React.FC = async () => {
@@ -71,7 +71,7 @@ export default async function Home({
     <>
       <div className="max-md:pt-18">
         <Image
-          src="/images/content/living-room-gray-armchair-two-seater-sofa.png"
+          src="/images/content/goth-placeholder.jpg"
           width={2880}
           height={1500}
           alt="Living room with gray armchair and two-seater sofa"

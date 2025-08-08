@@ -40,7 +40,7 @@ export const Header: React.FC = async () => {
           <LayoutColumn>
             <div className="flex justify-between items-center h-18 md:h-21">
               <h1 className="font-medium text-md">
-                <LocalizedLink href="/">SofaSocietyCo.</LocalizedLink>
+                <LocalizedLink href="/">Butchers Brains</LocalizedLink>
               </h1>
               <div className="flex items-center gap-8 max-md:hidden">
                 <LocalizedLink href="/about">About</LocalizedLink>
@@ -48,12 +48,12 @@ export const Header: React.FC = async () => {
                 <LocalizedLink href="/store">Shop</LocalizedLink>
               </div>
               <div className="flex items-center gap-3 lg:gap-6 max-md:hidden">
-                <RegionSwitcher
+                {/* <RegionSwitcher
                   countryOptions={countryOptions}
                   className="w-16"
                   selectButtonClassName="h-auto !gap-0 !p-1 transition-none"
                   selectIconClassName="text-current"
-                />
+                /> */}
                 <React.Suspense>
                   <SearchField countryOptions={countryOptions} />
                 </React.Suspense>
